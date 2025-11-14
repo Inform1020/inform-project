@@ -1,0 +1,49 @@
+:root {
+    --main-distance: 30px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+main {
+    background-color: #faebd7;
+    width: 1440px;
+    margin-left: 50%;
+    padding: var(--main-distance);
+    transform: translateX(-50%);
+}
+
+main section {
+    display: grid;
+    gap: var(--main-distance);
+}
+
+main section aside {
+    display: grid;
+    gap: var(--main-distance);
+    justify-items: center;
+}
+
+main section aside .title {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+}
+
+main section aside img {
+    max-width: 850px;
+    border-radius: 30px;
+}
+
+main section aside .text {
+    text-indent: 30px;
+    max-width: 850px;
+}
+
+main section .calendar {
+    width: 100%;
+}

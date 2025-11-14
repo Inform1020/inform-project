@@ -1,0 +1,25 @@
+@media screen and (max-width: 1440px) {
+    main {
+        width: unset;
+        margin-left: unset;
+        transform: unset;
+    }
+
+    main section aside img {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 720px) {
+    :root {
+        --main-distance: 20px;
+    }
+
+    main section aside .title {
+        font-size: 28px;
+    }
+
+    main section aside .text {
+        font-size: 12px;
+    }
+}
